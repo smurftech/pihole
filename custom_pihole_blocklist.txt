@@ -1,0 +1,73 @@
+# Custom Pi-hole blocklist for ads, analytics, trackers, and telemetry
+# Includes Samsung telemetry, Bugsnag, Sentry, Freshworks, Mouseflow, Lucky Orange
+
+# Samsung telemetry and ads
+ads.samsung.com
+config.samsungads.com
+samsungads.com
+log-ingestion.samsungacr.com
+samsungacr.com
+gpm.samsungqbe.com
+analytics.samsungknox.com
+metrics.samsung.com
+tracking.samsung.com
+
+# Bugsnag
+notify.bugsnag.com
+sessions.bugsnag.com
+bs-local.com
+bugsnag.com
+
+# Sentry
+sentry.io
+o1.ingest.sentry.io
+ingest.sentry.io
+
+# Freshworks / Freshdesk / Freshchat
+freshworks.com
+fw-cdn.com
+freshdesk.com
+freshchat.com
+wchat.freshchat.com
+in.fw-cdn.com
+
+# Mouseflow
+mouseflow.com
+cdn.mouseflow.com
+o2.mouseflow.com
+
+# Lucky Orange
+luckyorange.com
+cdn.luckyorange.com
+w1.luckyorange.com
+upload.luckyorange.net
+
+# Common ad and tracking domains
+doubleclick.net
+googleadservices.com
+googlesyndication.com
+google-analytics.com
+analytics.google.com
+ssl.google-analytics.com
+facebook.net
+connect.facebook.net
+pixel.facebook.com
+ads-twitter.com
+analytics.twitter.com
+segment.io
+api.segment.io
+mixpanel.com
+api.mixpanel.com
+hotjar.com
+script.hotjar.com
+fullstory.com
+clarity.ms
+app-measurement.com
+branch.io
+adjust.com
+appsflyer.com
+taboola.com
+outbrain.com
+criteo.com
+quantserve.com
+scorecardresearch.com
